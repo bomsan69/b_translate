@@ -1,0 +1,25 @@
+{
+  "name": "AI Translator",
+  "description": "Korean ↔ English translator",
+  "version": "0.1.0",
+  "manifest_version": 3,
+  "action": {
+    "default_title": "AI Translator",
+    "default_popup": "src/popup/popup.html"
+  },
+  "options_page": "src/options/options.html",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  },
+  "icons": {
+    "16": "src/assets/icon16.png",
+    "48": "src/assets/icon48.png",
+    "128": "src/assets/icon128.png"
+  }
+}
